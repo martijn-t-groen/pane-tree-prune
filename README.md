@@ -1,0 +1,1 @@
+Checks a local SQLite inventory path for stale git worktrees tied to closed tmux panes and prints key=value status lines with no external deps.
