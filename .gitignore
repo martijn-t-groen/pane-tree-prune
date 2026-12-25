@@ -1,0 +1,8 @@
+# martijn-t-groen/pane-tree-prune
+*.tar.gz
+.env
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
